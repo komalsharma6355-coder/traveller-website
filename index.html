@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelX Pro | Final Version</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Travel<span>X</span></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#admin">Admin Area</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Adventure Awaits</h1>
+            <p>Explore the world with our premium travel packages and services.</p>
+            <a href="#destinations" class="btn">Start Journey</a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <h2 class="section-title">Popular Destinations</h2>
+        <div class="container" id="destination-container">
+            <!-- JS will load cards here -->
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">Our Premium Services</h2>
+        <p style="text-align:center; margin-top:-20px; margin-bottom:30px;">Click on a service to select it!</p>
+        <div class="container">
+            <div class="service-box"><i>✈️</i><h3>Flight Booking</h3><p>Fastest worldwide bookings.</p></div>
+            <div class="service-box"><i>🏨</i><h3>Hotel Stay</h3><p>Top-rated luxury resorts.</p></div>
+            <div class="service-box"><i>🗺️</i><h3>Travel Guides</h3><p>Expert local professionals.</p></div>
+            <div class="service-box"><i>🛡️</i><h3>Insurance</h3><p>Complete travel safety.</p></div>
+            <div class="service-box"><i>🛂</i><h3>Visa Assist</h3><p>Zero-hassle visa processing.</p></div>
+            <div class="service-box"><i>🚗</i><h3>Car Rental</h3><p>Private luxury vehicles.</p></div>
+        </div>
+    </section>
+
+    <!-- Admin Section -->
+    <section class="admin" id="admin">
+        <div class="admin-card">
+            <h2>Add New Location</h2>
+            <form id="admin-form">
+                <input type="text" id="place-name" placeholder="Place Name" required>
+                <input type="text" id="place-img" placeholder="Image URL" required>
+                <input type="text" id="place-desc" placeholder="Description" required>
+                <input type="number" id="place-price" placeholder="Price ($)" required>
+                <button type="submit" class="btn admin-btn">Add Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Professional Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@travelx.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, NY, USA</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+            <div class="contact-form-container">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="mobile number" required>
+                    </div>
+                    <textarea placeholder="Tell us about your dream trip..." rows="5" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TravelX Pro. Designed for Travelers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
